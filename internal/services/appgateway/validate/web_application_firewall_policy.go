@@ -55,6 +55,7 @@ var ValidateWebApplicationFirewallPolicyRuleGroupName = validation.StringInSlice
 	"MS-ThreatIntel-AppSec",
 	"MS-ThreatIntel-SQLI",
 	"MS-ThreatIntel-CVEs",
+	"MS-ThreatIntel-Response-CVEs",
 	"MS-ThreatIntel-XSS",
 }, false)
 
